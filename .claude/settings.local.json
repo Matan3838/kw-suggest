@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --no-import-alias --use-pnpm --turbopack)",
+      "Bash(pnpm add clsx tailwind-merge class-variance-authority lucide-react)",
+      "Bash(pnpm tsx scripts/seed.ts)"
+    ]
+  }
+}
